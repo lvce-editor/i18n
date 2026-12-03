@@ -4,7 +4,7 @@ const RE_PLACEHOLDER = /\{(PH\d+)\}/g
 
 export const i18nString = (
   key: string,
-  placeholders: any = emptyObject,
+  placeholders: Readonly<Record<string, unknown>> = emptyObject,
 ): string => {
   if (placeholders === emptyObject) {
     return key
